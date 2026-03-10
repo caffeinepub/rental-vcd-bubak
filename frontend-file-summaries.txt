@@ -1,0 +1,11 @@
+{
+  "frontend/src/index.css": "Global styles with warm nostalgic OKLCH color palette (burgundy, gold, amber) for VCD rental store theme, including print styles for receipts.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, theme provider, and routes for home, catalog, VCD detail, and kasir pages.",
+  "frontend/src/components/Layout.tsx": "Application layout component with header navigation, logo, and footer containing branding and service information.",
+  "frontend/src/pages/HomePage.tsx": "Homepage explaining rental concept with hero section, step-by-step rental/purchase processes, payment methods, and call-to-action.",
+  "frontend/src/pages/CatalogPage.tsx": "VCD catalog page displaying all 50 VCDs with search, category filtering, cover images, pricing, and availability status.",
+  "frontend/src/pages/VCDDetailPage.tsx": "Individual VCD detail page showing cover image, description, pricing cards, 10-second demo video preview, and kasir action button.",
+  "frontend/src/pages/KasirPage.tsx": "Elegant POS interface with tabs for new transactions (rental/purchase) and returns, featuring VCD selection, payment methods, and transaction summary; fixed to use enum comparison for transaction status filtering.",
+  "frontend/src/components/ReceiptView.tsx": "Printable receipt component displaying transaction details, VCD info, payment method, and due date with print functionality; fixed to use enum comparison instead of __kind__ property.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including fetching VCDs, transactions, and mutations for rent, purchase, and return operations."
+}

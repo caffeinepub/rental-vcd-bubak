@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        /* Warm nostalgic palette for VCD rental store */
+        --background: 0.98 0.01 60;
+        --foreground: 0.25 0.02 30;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 30;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 30;
+        /* Deep burgundy primary */
+        --primary: 0.42 0.15 15;
+        --primary-foreground: 0.98 0.01 60;
+        /* Warm gold secondary */
+        --secondary: 0.88 0.08 80;
+        --secondary-foreground: 0.25 0.02 30;
+        --muted: 0.94 0.01 60;
+        --muted-foreground: 0.55 0.02 30;
+        /* Warm amber accent */
+        --accent: 0.75 0.12 60;
+        --accent-foreground: 0.25 0.02 30;
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.98 0.01 60;
+        --border: 0.90 0.01 60;
+        --input: 0.90 0.01 60;
+        --ring: 0.42 0.15 15;
+        --chart-1: 0.65 0.18 25;
+        --chart-2: 0.70 0.15 200;
+        --chart-3: 0.60 0.12 140;
+        --chart-4: 0.75 0.12 60;
+        --chart-5: 0.55 0.10 300;
+    }
+
+    .dark {
+        /* Dark mode with warm undertones */
+        --background: 0.18 0.02 30;
+        --foreground: 0.95 0.01 60;
+        --card: 0.22 0.02 30;
+        --card-foreground: 0.95 0.01 60;
+        --popover: 0.20 0.02 30;
+        --popover-foreground: 0.95 0.01 60;
+        /* Lighter burgundy for dark mode */
+        --primary: 0.65 0.15 15;
+        --primary-foreground: 0.18 0.02 30;
+        /* Warm gold */
+        --secondary: 0.75 0.12 60;
+        --secondary-foreground: 0.18 0.02 30;
+        --muted: 0.28 0.02 30;
+        --muted-foreground: 0.70 0.01 60;
+        --accent: 0.55 0.12 40;
+        --accent-foreground: 0.95 0.01 60;
+        --destructive: 0.60 0.22 25;
+        --destructive-foreground: 0.95 0.01 60;
+        --border: 0.30 0.02 30;
+        --input: 0.30 0.02 30;
+        --ring: 0.65 0.15 15;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-muted;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/30 rounded-md;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/50;
+}
+
+/* Print styles for receipt */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    .print-receipt,
+    .print-receipt * {
+        visibility: visible;
+    }
+    .print-receipt {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+    .no-print {
+        display: none !important;
+    }
+}
